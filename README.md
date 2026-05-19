@@ -11,7 +11,7 @@ A modern React + Vite dashboard for tracking the International Space Station, br
 - News search, sorting, refresh, and localStorage cache
 - Recharts speed and news distribution charts
 - Floating chatbot that only answers from dashboard data
-- Dark/light mode with localStorage persistence
+- Dark/light mode with localStorage persistence.
 - Responsive glassmorphism UI with loading and toast states
 
 ## Run Locally
